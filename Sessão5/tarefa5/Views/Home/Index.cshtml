@@ -1,0 +1,19 @@
+﻿@model List<tarefa5.Models.ComentarioSeguro>
+
+<h2>Comentários Seguros</h2>
+
+<form method="post" asp-action="Adicionar">
+    <input type="text" name="texto" placeholder="Escreve um comentário" />
+    <button type="submit">Adicionar</button>
+</form>
+
+<hr />
+
+<h3>Lista de comentários:</h3>
+
+<ul>
+    @foreach (var c in Model)
+    {
+        <li>@c.ConteudoSeguro</li>
+    }
+</ul>

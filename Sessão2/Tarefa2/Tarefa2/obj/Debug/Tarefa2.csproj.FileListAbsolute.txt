@@ -1,0 +1,8 @@
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\bin\Debug\Tarefa2.exe.config
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\bin\Debug\Tarefa2.exe
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\bin\Debug\Tarefa2.pdb
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\obj\Debug\Tarefa2.csproj.AssemblyReference.cache
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\obj\Debug\Tarefa2.csproj.CoreCompileInputs.cache
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\obj\Debug\Tarefa2.exe
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\obj\Debug\Tarefa2.pdb
+C:\Users\helen\OneDrive\Ambiente de Trabalho\Formação_2025_2026\Segurança no desenvolvimento de Software\Sessão2\Tarefa2\Tarefa2\obj\Debug\Tarefa2.exe.config
